@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { ShoppingBag, Plus, Minus, ChevronRight, X, Trash2, Utensils, Facebook, MapPin, Loader2, Gift, Star } from 'lucide-react';
+import { ShoppingBag, Plus, Minus, ChevronRight, X, Trash2, Utensils, Facebook, MapPin, Loader2, Gift, Star, Waves, Anchor } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { fetchSheetData, submitSheetData, SheetDish, SheetCategory, SHEET_ID } from './services/googleSheets';
 import { DEFAULT_MENU_DATA } from './data/menuData';
@@ -7,14 +7,14 @@ import { DEFAULT_MENU_DATA } from './data/menuData';
 // ==========================================
 // 📋 CONFIGURACIÓN DE LA PLANTILLA DEL MENÚ
 // ==========================================
-const RESTAURANTE_NAME = "Snack Tutti Frutti";
-const RESTAURANTE_SLOGAN = "Snack y Juguería Tropical";
-const WHATSAPP_NUMBER = "51942661467"; // Reemplaza con tu número de WhatsApp con código de país
+const RESTAURANTE_NAME = "Puerto Marino Resto Bar";
+const RESTAURANTE_SLOGAN = "Restaurant - Cevichería y Marisquería";
+const WHATSAPP_NUMBER = "51997357495"; // Primary WhatsApp number
 const FACEBOOK_URL = "";
-const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Puesto+E16+-+Interior+Mercado+2+-+Tarapoto";
-const LOGO_FOOTER_PATH = "/logo_tutti_frutti.png"; // Reemplaza con la ruta de tu logo en public/
-const BANNER_PATH = "/tropical_banner.png"; // Reemplaza con la ruta de tu banner en public/
-const MARQUEE_TEXT = "🍓 JUGOS FRESCOS Y NATURALES • 🌴 SABOR TROPICAL DESDE TARAPOTO • ¡PRUEBA NUESTROS ANTOJITOS DE LA SELVA! 🍍🍹 • ";
+const MAPS_URL = "";
+const LOGO_FOOTER_PATH = ""; // No custom footer image needed by default
+const BANNER_PATH = ""; // No custom banner path
+const MARQUEE_TEXT = "🌊 PUERTO MARINO RESTO BAR • CEVICHERÍA Y MARISQUERÍA • CEVICHES, MARISCOS, RONDAS Y PLATOS AMAZÓNICOS • ¡PREPARADO AL INSTANTE! 🦐🐟 • ";
 // ==========================================
 
 // Mapa de imágenes locales por defecto para platos conocidos (vacío por defecto para la plantilla)
@@ -236,7 +236,7 @@ export default function App() {
 
   if (loading) {
     return (
-      <div className="flex flex-col items-center justify-center min-h-screen bg-white">
+      <div className="flex flex-col items-center justify-center min-h-screen bg-light">
         <Loader2 className="w-12 h-12 text-primary animate-spin mb-4" />
         <p className="font-slogan text-primary font-bold tracking-widest uppercase text-xs">Cargando delicias...</p>
       </div>
@@ -244,11 +244,11 @@ export default function App() {
   }
 
   return (
-    <div className="max-w-md mx-auto bg-white min-h-screen relative shadow-2xl overflow-hidden flex flex-col font-sans">
+    <div className="max-w-md mx-auto bg-light min-h-screen relative shadow-2xl overflow-hidden flex flex-col font-sans">
       <header className="sticky top-0 bg-white/95 backdrop-blur-md z-50 px-5 py-4 flex justify-between items-center border-b border-gray-100">
         <div className="flex flex-col items-start">
-          <h1 className="font-title text-[28px] text-primary leading-none tracking-wide">{RESTAURANTE_NAME}</h1>
-          <span className="font-slogan text-[11px] text-secondary font-bold tracking-wider mt-0.5">{RESTAURANTE_SLOGAN}</span>
+          <h1 className="logo-style text-[28px] leading-none tracking-wide">{RESTAURANTE_NAME}</h1>
+          <span className="font-slogan text-[11px] text-primary font-bold tracking-wider mt-0.5">{RESTAURANTE_SLOGAN}</span>
         </div>
         <div className="flex items-center gap-2">
           {FACEBOOK_URL && (
@@ -305,19 +305,23 @@ export default function App() {
           }}
           transition={{ repeat: Infinity, duration: 1.5 }}
           onClick={() => setShowBirthdayForm(true)}
-          className="w-full bg-gradient-to-r from-yellow-500 via-secondary to-amber-500 text-white py-3 px-4 rounded-2xl flex items-center justify-center gap-2 font-bold text-[10px] sm:text-[11px] uppercase tracking-wide border border-yellow-400 relative overflow-hidden group text-center"
+          className="w-full bg-gradient-to-r from-primary via-[#0ea5e9] to-secondary text-white py-3.5 px-4 rounded-2xl flex items-center justify-center gap-2 font-bold text-[10px] sm:text-[11px] uppercase tracking-wide border border-primary/10 relative overflow-hidden group text-center shadow-md shadow-primary/10"
         >
           <div className="absolute inset-0 shimmer opacity-30 mix-blend-overlay"></div>
           <Gift size={18} className="animate-bounce shrink-0" />
-          <span>¡Ponle sabor y color a tu cumpleaños! 🍓 <span className="text-yellow-100 font-black underline">Regístrate aquí</span> y llévate un batido Tutti Frutti de cortesía para celebrar de forma tropical. 🥤🎁</span>
+          <span>¡Registra tu cumpleaños y celebra con una sorpresa marina en Puerto Marino! 🎁🌊 <span className="text-yellow-100 font-black underline">Regístrate aquí</span></span>
         </motion.button>
       </div>
 
       <div className="px-5 pt-4 pb-3">
-        <div className="relative w-full rounded-3xl overflow-hidden shadow-xl aspect-[2/1] bg-gradient-to-br from-primary/10 to-secondary/15 flex flex-col items-center justify-center text-center p-4 border border-dashed border-primary/20">
-          <p className="font-dish font-bold text-primary text-sm uppercase tracking-wider">
-            aca va a imagen
-          </p>
+        <div className="relative w-full rounded-3xl overflow-hidden shadow-md aspect-[2.2/1] bg-gradient-to-br from-primary via-[#0ea5e9] to-[#0284C7]/80 flex flex-col items-center justify-center text-center p-5 border border-primary/10 text-white">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-white/10 to-transparent"></div>
+          <Waves className="text-secondary mb-2 animate-bounce" size={32} />
+          <h2 className="logo-style text-3xl leading-none text-secondary tracking-wide mb-1">Puerto Marino</h2>
+          <p className="font-sans text-[10px] text-sky-100 uppercase tracking-widest font-semibold">{RESTAURANTE_SLOGAN}</p>
+          <div className="mt-2 bg-white/10 px-3 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider border border-white/10">
+            🐟 ¡Preparado al Instante! 🦐
+          </div>
         </div>
       </div>
 
@@ -327,13 +331,13 @@ export default function App() {
             <button
               key={cat.id}
               onClick={() => scrollToCategory(cat.id)}
-              className={`px-4 py-2 rounded-full text-[11px] font-category font-semibold whitespace-nowrap transition-all duration-200 border
+              className={`px-4 py-2 rounded-full text-[11px] font-category font-semibold tracking-wider whitespace-nowrap transition-all duration-200 border
                 ${activeCategory === cat.id
                   ? 'bg-primary text-white border-primary shadow-md shadow-primary/20'
                   : 'bg-white text-dark border-gray-200 hover:border-primary/40 hover:text-primary'
                 }`}
             >
-              {cat.nombre}
+              {cat.nombre.toUpperCase()}
             </button>
           ))}
         </div>
@@ -346,7 +350,7 @@ export default function App() {
               <div className="flex items-center gap-2 mb-1">
                 <Utensils className="text-primary wave-icon" size={22} />
                 <h3 className="font-category font-semibold text-primary text-[26px] leading-none tracking-wide category-underline">
-                  {cat.nombre}
+                  {cat.nombre.toUpperCase()}
                 </h3>
               </div>
             </div>
@@ -358,11 +362,21 @@ export default function App() {
                   whileHover={{ y: -4 }}
                   className="bg-white rounded-[2rem] overflow-hidden flex flex-col shadow-sm border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all duration-200"
                 >
-                  <div className="bg-primary/5 aspect-square flex items-center justify-center relative overflow-hidden p-4 border-b border-gray-100">
-                    <span className="font-dish font-bold text-[11px] text-primary uppercase tracking-wider text-center">
-                      aca va a imagen
-                    </span>
-                  </div>
+                  {dish.imagen ? (
+                    <div className="aspect-square w-full relative overflow-hidden border-b border-gray-100">
+                      <img
+                        src={dish.imagen}
+                        alt={dish.nombre}
+                        className="w-full h-full object-cover cursor-pointer"
+                        onClick={() => setSelectedImage(dish.imagen || null)}
+                      />
+                    </div>
+                  ) : (
+                    <div className="bg-gradient-to-br from-primary/5 to-primary/10 aspect-square flex flex-col items-center justify-center relative p-4 border-b border-gray-100 text-primary/30">
+                      <Waves size={32} className="stroke-[1.5] text-primary/40 mb-1" />
+                      <span className="font-sans text-[9px] font-semibold text-primary/50 tracking-widest uppercase">Puerto Marino</span>
+                    </div>
+                  )}
                   
                   <div className="p-4 flex flex-col flex-1">
                     <h4 className="font-dish font-bold text-dark text-[13px] leading-tight mb-1">
@@ -375,7 +389,7 @@ export default function App() {
                     )}
                     <div className="flex-1"></div>
                     <div className="flex items-center justify-between mt-2">
-                      <span className="font-dish font-bold text-primary text-[16px] whitespace-nowrap">
+                      <span className="price-capsule whitespace-nowrap">
                         {dish.precio}
                       </span>
                       <motion.button
@@ -406,12 +420,24 @@ export default function App() {
           </motion.button>
         </section>
 
-        <footer className="mt-8 pt-8 pb-10 border-t border-gray-200 flex flex-col items-center justify-center">
-          <p className="font-title text-2xl text-primary mb-4">{RESTAURANTE_NAME}</p>
-          <div className="w-32 h-32 mb-6 rounded-2xl border border-dashed border-primary/30 bg-primary/5 flex items-center justify-center text-center p-2">
-            <span className="font-dish font-bold text-[10px] text-primary uppercase tracking-wide">aca va a imagen</span>
+        <footer className="mt-8 pt-8 pb-10 border-t border-gray-200 flex flex-col items-center justify-center px-5 text-center">
+          <p className="logo-style text-3xl mb-3">{RESTAURANTE_NAME}</p>
+          <div className="w-16 h-16 mb-4 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+            <Anchor size={32} className="animate-pulse" />
           </div>
-          <p className="text-[11px] text-gray-400 font-medium">© 2026 Todos los derechos reservados.</p>
+          <p className="text-xs text-gray-500 font-medium max-w-xs mb-6">
+            Cevichería, marisquería y resto bar de identidad tropical-costera, con estética marina, playera y amazónica.
+          </p>
+          <div className="flex flex-col gap-1 items-center mb-6 bg-white/60 p-4 rounded-2xl border border-gray-100 w-full max-w-[280px]">
+            <span className="text-[10px] uppercase tracking-wider text-gray-400 font-bold">Pedidos y Consultas</span>
+            <a href="https://wa.me/51997357495" target="_blank" rel="noopener noreferrer" className="text-sm text-primary font-bold hover:underline">
+              📞 51 997 357 495
+            </a>
+            <a href="https://wa.me/51983338062" target="_blank" rel="noopener noreferrer" className="text-sm text-primary font-bold hover:underline">
+              📞 51 983 338 062
+            </a>
+          </div>
+          <p className="text-[10px] text-gray-400 font-medium">© 2026 Todos los derechos reservados.</p>
         </footer>
 
         <div className="bg-dark py-6 flex flex-col items-center justify-center">
@@ -597,29 +623,29 @@ export default function App() {
                 <form onSubmit={handleBirthdaySubmit} className="space-y-3">
                   <div>
                     <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Nombre Completo</label>
-                    <input required type="text" value={birthdayData.nombre} onChange={e => setBirthdayData({...birthdayData, nombre: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-secondary/50 transition-colors" placeholder="Ej. Juan Pérez" />
+                    <input required type="text" value={birthdayData.nombre} onChange={e => setBirthdayData({...birthdayData, nombre: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" placeholder="Ej. Juan Pérez" />
                   </div>
                   <div>
                     <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Teléfono</label>
                     <input required type="tel" minLength={9} maxLength={11} pattern="[0-9]*" value={birthdayData.telefono} onChange={e => {
-                      const val = e.target.value.replace(/\D/g, '');
-                      setBirthdayData({...birthdayData, telefono: val});
-                    }} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-secondary/50 transition-colors" placeholder="Ej. 987654321" />
+                       const val = e.target.value.replace(/\D/g, '');
+                       setBirthdayData({...birthdayData, telefono: val});
+                    }} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" placeholder="Ej. 987654321" />
                   </div>
                   <div>
                     <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Fecha de Nacimiento</label>
-                    <input required type="date" value={birthdayData.fechaNacimiento} onChange={e => setBirthdayData({...birthdayData, fechaNacimiento: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-secondary/50 transition-colors text-gray-700" />
+                    <input required type="date" value={birthdayData.fechaNacimiento} onChange={e => setBirthdayData({...birthdayData, fechaNacimiento: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors text-gray-700" />
                   </div>
                   <div>
                     <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Distrito</label>
-                    <input required type="text" value={birthdayData.distrito} onChange={e => setBirthdayData({...birthdayData, distrito: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-secondary/50 transition-colors" placeholder="Ej. Miraflores" />
+                    <input required type="text" value={birthdayData.distrito} onChange={e => setBirthdayData({...birthdayData, distrito: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" placeholder="Ej. Miraflores" />
                   </div>
                   <div>
                     <label className="text-[10px] font-bold text-gray-400 uppercase ml-1">Correo Electrónico (Opcional)</label>
-                    <input type="email" value={birthdayData.correo} onChange={e => setBirthdayData({...birthdayData, correo: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-secondary/50 transition-colors" placeholder="correo@ejemplo.com" />
+                    <input type="email" value={birthdayData.correo} onChange={e => setBirthdayData({...birthdayData, correo: e.target.value})} className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary/50 transition-colors" placeholder="correo@ejemplo.com" />
                   </div>
                   
-                  <button disabled={isSubmittingBirthday} type="submit" className="w-full bg-secondary text-white py-3 rounded-xl font-bold text-sm shadow-md shadow-secondary/20 mt-2 disabled:opacity-70 flex justify-center items-center">
+                  <button disabled={isSubmittingBirthday} type="submit" className="w-full bg-primary text-white py-3 rounded-xl font-bold text-sm shadow-md shadow-primary/20 mt-2 disabled:opacity-70 flex justify-center items-center cursor-pointer">
                     {isSubmittingBirthday ? <Loader2 size={18} className="animate-spin" /> : "Guardar mis datos"}
                   </button>
                 </form>

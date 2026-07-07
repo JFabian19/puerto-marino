@@ -13,757 +13,349 @@ export interface Category {
 
 export const DEFAULT_MENU_DATA: Category[] = [
   {
-    id: "sandwich",
-    nombre: "Sandwich",
+    id: "platos-amazonicos",
+    nombre: "Platos Amazónicos",
     items: [
       {
-        nombre: "Pollo",
-        descripcion: "Sandwich clásico de pollo deshilachado.",
-        precio: "S/. 4.00",
+        nombre: "Chaufa Amazónico",
+        descripcion: "Chaufa amazónico con cecina y chorizo.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Queso",
-        descripcion: "Sandwich con tajadas de queso fresco.",
-        precio: "S/. 3.50",
+        nombre: "Tacacho con Cecina",
+        descripcion: "Tacacho acompañado con cecina. Preguntar disponibilidad.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Jamonada",
-        descripcion: "Sandwich clásico con jamonada.",
-        precio: "S/. 3.50",
+        nombre: "Tacacho con Chorizo",
+        descripcion: "Tacacho acompañado con chorizo.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Hot Dog",
-        descripcion: "Sandwich con hot dog en rodajas.",
-        precio: "S/. 3.50",
+        nombre: "Tacacho Mixto",
+        descripcion: "Tacacho mixto con cecina y chorizo.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Huevo",
-        descripcion: "Sandwich con huevo frito.",
-        precio: "S/. 3.50",
+        nombre: "Patacones a lo Puerto Marino",
+        descripcion: "Patacones acompañados con pollo frito o bistek.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Palta",
-        descripcion: "Sandwich fresco con palta en rodajas.",
-        precio: "S/. 4.00",
+        nombre: "Tacacho con Pollo Frito",
+        descripcion: "Tacacho acompañado con pollo frito.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Chorizo",
-        descripcion: "Sandwich contundente con chorizo frito.",
-        precio: "S/. 6.00",
+        nombre: "Tacacho con Lomo Saltado",
+        descripcion: "Tacacho acompañado con lomo saltado.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Cecina",
-        descripcion: "Sandwich con auténtica cecina regional.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chicharrón",
-        descripcion: "Sandwich tradicional con chicharrón de cerdo.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Mixto",
-        descripcion: "Sandwich clásico mixto caliente de jamonada y queso.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Triple",
-        descripcion: "Sandwich triple tradicional en pan de molde.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chorizo Revuelto",
-        descripcion: "Sandwich de chorizo frito revuelto con huevo.",
-        precio: "S/. 7.00",
+        nombre: "Tacacho a lo Puerto Marino",
+        descripcion: "Tacacho especial al estilo de la casa.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "hamburguesas",
-    nombre: "Hamburguesas",
+    id: "marinos-fritos",
+    nombre: "Marinos Fritos",
     items: [
       {
-        nombre: "Simple",
-        descripcion: "Hamburguesa clásica de carne con pan, lechuga y tomate.",
-        precio: "S/. 4.00",
+        nombre: "Chicharrón de Pescado",
+        descripcion: "Chicharrón de pescado acompañado de yuca frita, plátano frito y ensalada.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Royal",
-        descripcion: "Hamburguesa con huevo frito.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón de Doncella",
+        descripcion: "Chicharrón preparado con doncella.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Cheese",
-        descripcion: "Hamburguesa con deliciosa capa de queso derretido.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón Mixto",
+        descripcion: "Fritura marina mixta.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Cheese Royal",
-        descripcion: "Hamburguesa con queso derretido y huevo frito.",
-        precio: "S/. 7.00",
+        nombre: "Chicharrón de Pota",
+        descripcion: "Chicharrón preparado con pota.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Jalea de Pescado",
+        descripcion: "Jalea marina preparada con pescado frito.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Jalea Real de Mariscos",
+        descripcion: "Jalea especial preparada con mariscos.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Trucha a lo Puerto Marino",
+        descripcion: "Trucha preparada al estilo especial de Puerto Marino.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "jugos",
-    nombre: "Jugos",
+    id: "combos-marinos",
+    nombre: "Combos Marinos",
     items: [
       {
-        nombre: "Surtido",
-        descripcion: "Jugo surtido clásico de la casa.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche de Pescado + Chicharrón",
+        descripcion: "Combo marino con ceviche de pescado y chicharrón.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Papaya",
-        descripcion: "Jugo natural de papaya fresca.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche Mixto + Chicharrón Mixto",
+        descripcion: "Combo con ceviche mixto y chicharrón mixto.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Piña",
-        descripcion: "Jugo natural y refrescante de piña.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche de Doncella + Chicharrón",
+        descripcion: "Combo con ceviche de doncella y chicharrón.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Maracuyá",
-        descripcion: "Jugo natural de maracuyá.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche Mixto + Arroz con Mariscos",
+        descripcion: "Combo con ceviche mixto y arroz con mariscos.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Naranja",
-        descripcion: "Jugo natural de naranja recién exprimida.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche Mixto + Chaufa de Mariscos",
+        descripcion: "Combo con ceviche mixto y chaufa de mariscos.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Fresa",
-        descripcion: "Jugo natural de fresas frescas.",
-        precio: "S/. 6.00",
+        nombre: "Ceviche de Pescado + Chaufa de Mariscos",
+        descripcion: "Combo con ceviche de pescado y chaufa de mariscos.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Taperibá",
-        descripcion: "Jugo exótico regional de taperibá.",
-        precio: "S/. 6.00",
+        nombre: "Chicharrón + Chaufa de Mariscos",
+        descripcion: "Combo con chicharrón y chaufa de mariscos.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Camu Camu",
-        descripcion: "Jugo regional rico en vitamina C a base de camu camu.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Uva",
-        descripcion: "Jugo natural dulce de uva.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Guanábana",
-        descripcion: "Jugo cremoso y natural de guanábana.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Melón",
-        descripcion: "Jugo natural y refrescante de melón.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Cocona",
-        descripcion: "Jugo regional cítrico y refrescante de cocona.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Mango",
-        descripcion: "Jugo natural de pulpa de mango.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Aguaje",
-        descripcion: "Jugo exótico amazónico de aguaje.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Arándano",
-        descripcion: "Jugo natural antioxidante de arándanos.",
-        precio: "S/. 7.00",
+        nombre: "Arroz con Mariscos + Chicharrón",
+        descripcion: "Combo con arroz con mariscos y chicharrón.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "milkshakes-batidos",
-    nombre: "Milkshakes - Batidos",
+    id: "trio-marino",
+    nombre: "Trío Marino",
     items: [
       {
-        nombre: "Fresa con Leche",
-        descripcion: "Batido cremoso de fresa y leche.",
-        precio: "S/. 11.00",
+        nombre: "Ceviche Mixto + Chicharrón + Chaufa de Mariscos",
+        descripcion: "Trío marino con ceviche mixto, chicharrón y chaufa de mariscos.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Lúcuma con Leche",
-        descripcion: "Batido espeso y dulce de lúcuma con leche.",
-        precio: "S/. 11.00",
+        nombre: "Ceviche + Jalea + Chaufa de Mariscos",
+        descripcion: "Trío marino con ceviche, jalea y chaufa de mariscos.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Arándano con Leche",
-        descripcion: "Batido cremoso de arándanos con leche.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Plátano con Leche",
-        descripcion: "Batido clásico y nutritivo de plátano con leche.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Piña con Leche",
-        descripcion: "Batido refrescante de piña con leche.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Uva con Leche",
-        descripcion: "Batido especial de uva dulce con leche.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Guanábana con Leche",
-        descripcion: "Batido muy cremoso de pulpa de guanábana y leche.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Mango con Leche",
-        descripcion: "Batido dulce y tropical de mango con leche.",
-        precio: "S/. 9.00",
+        nombre: "Ceviche Mixto + Arroz con Mariscos + Chicharrón",
+        descripcion: "Trío marino con ceviche mixto, arroz con mariscos y chicharrón.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "antojitos",
-    nombre: "Antojitos",
+    id: "ronda-marina",
+    nombre: "Ronda Marina",
     items: [
       {
-        nombre: "Tamales, Humitas, Cutacho",
-        descripcion: "Porción de opciones tradicionales a elección.",
-        precio: "S/. 3.00",
-        imagen: ""
-      },
-      {
-        nombre: "Empanadas",
-        descripcion: "Empanadas horneadas rellenas.",
-        precio: "S/. 4.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papa Rellena",
-        descripcion: "Clásica papa rellena doradita.",
-        precio: "S/. 3.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papa a la Huancaína",
-        descripcion: "Papas bañadas en tradicional salsa de ají amarillo y queso.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Causa Rellena",
-        descripcion: "Causa de papa amarilla rellena, suave y fresca.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Ocopa",
-        descripcion: "Papas bañadas en salsa tradicional de huacatay y maní.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Juanes",
-        descripcion: "Platillo insignia de la selva a base de arroz y gallina envuelto en hoja de bijao.",
-        precio: "S/. 3.00",
-        imagen: ""
-      },
-      {
-        nombre: "Pizza",
-        descripcion: "Porción de pizza.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Maduro con Huevo",
-        descripcion: "Plátano maduro frito acompañado de huevo.",
-        precio: "S/. 5.00",
+        nombre: "Ronda Marina",
+        descripcion: "Ceviche, arroz con mariscos o chaufa de mariscos, chicharrón y jalea. Incluye media jarra de refresco.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "bebidas-calientes",
-    nombre: "Bebidas Calientes",
+    id: "ronda-familiar",
+    nombre: "Ronda Familiar",
     items: [
       {
-        nombre: "Café",
-        descripcion: "Taza de café pasado caliente.",
-        precio: "S/. 3.00",
-        imagen: ""
-      },
-      {
-        nombre: "Leche",
-        descripcion: "Taza de leche caliente.",
-        precio: "S/. 3.50",
-        imagen: ""
-      },
-      {
-        nombre: "Café con Leche",
-        descripcion: "Café pasado con leche caliente.",
-        precio: "S/. 4.00",
-        imagen: ""
-      },
-      {
-        nombre: "Milo con Leche",
-        descripcion: "Bebida achocolatada caliente con leche.",
-        precio: "S/. 4.00",
-        imagen: ""
-      },
-      {
-        nombre: "Avena con Quinua",
-        descripcion: "Bebida andina caliente y muy nutritiva.",
-        precio: "S/. 3.00",
-        imagen: ""
-      },
-      {
-        nombre: "Infusiones",
-        descripcion: "Té, anís o manzanilla caliente.",
-        precio: "S/. 3.00",
+        nombre: "Ronda Familiar",
+        descripcion: "Ceviche, arroz con mariscos, chicharrón, chaufa de mariscos y jalea. Incluye una jarra de refresco.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "caldos",
-    nombre: "Caldos",
+    id: "extras",
+    nombre: "Extras",
     items: [
       {
-        nombre: "Gallina",
-        descripcion: "Sustancioso caldo de gallina regional con fideos y huevo.",
-        precio: "S/. 16.00",
-        imagen: ""
-      },
-      {
-        nombre: "Pata",
-        descripcion: "Caldo concentrado tradicional de pata.",
-        precio: "S/. 16.00",
-        imagen: ""
-      },
-      {
-        nombre: "Inchicapi de Gallina",
-        descripcion: "Sopa amazónica espesa a base de maní y gallina regional.",
-        precio: "S/. 16.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "jugos-super-especiales",
-    nombre: "Jugos Super Especiales (3 Frutas Diferentes)",
-    items: [
-      {
-        nombre: "Plenitud Total",
-        descripcion: "Combinación de Papaya, Uva y Naranja.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Manzanito Coqueto",
-        descripcion: "Combinación de Plátano Manzano, Maracuyá y Piña.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Brillo Solar",
-        descripcion: "Combinación tropical de Mango, Papaya y Naranja.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Carmín Tentador",
-        descripcion: "Combinación de Fresa, Maracuyá y Papaya.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Corazón Sano",
-        descripcion: "Combinación refrescante de Guanábana, Melón y Limón.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Copito de Nieve",
-        descripcion: "Combinación de Guanábana, Melón y Piña.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Palmera Tropical",
-        descripcion: "Combinación de Melón, Uva y Piña.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Jugo Tentación",
-        descripcion: "Exótica combinación de Mango, Piña y Taperibá.",
-        precio: "S/. 9.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "extractos",
-    nombre: "Extractos",
-    items: [
-      {
-        nombre: "Verde",
-        descripcion: "Extracto verde detox purificante.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Zanahoria",
-        descripcion: "Extracto puro de zanahoria fresca.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Beterraga",
-        descripcion: "Extracto energizante de beterraga.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Mixto",
-        descripcion: "Combinación de vegetales a elección.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Ensalada de Frutas",
-        descripcion: "Plato completo de frutas frescas de estación picadas.",
-        precio: "S/. 9.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "platos",
-    nombre: "Platos",
-    items: [
-      {
-        nombre: "Chaufa Simple",
-        descripcion: "Arroz chaufa base salteado al wok.",
-        precio: "S/. 5.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chaufa con Huevo",
-        descripcion: "Arroz chaufa clásico con trozos de tortilla de huevo.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chaufa con Pollo",
-        descripcion: "Arroz chaufa con trozos de pollo salteados al wok.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chaufa con Cecina",
-        descripcion: "Arroz chaufa regional con sabrosa cecina amazónica.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chaufa con Chorizo",
-        descripcion: "Arroz chaufa con chorizo frito.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chaufa Regional Mixto",
-        descripcion: "Arroz chaufa contundente con mezcla de carnes regionales.",
-        precio: "S/. 13.00",
-        imagen: ""
-      },
-      {
-        nombre: "Arroz a la Cubana",
-        descripcion: "Arroz blanco servido con huevo montado y plátano frito.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Chicharrón",
-        descripcion: "Plato contundente de chicharrón de cerdo.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Tilapia Frita",
-        descripcion: "Pescado tilapia entera frita crocante.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Pechuga de Pollo",
-        descripcion: "Filete de pechuga de pollo cocida a la plancha.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Milanesa",
-        descripcion: "Filete de carne o pollo empanizado y frito.",
-        precio: "S/. 9.00",
+        nombre: "Chaufa de Pollo",
+        descripcion: "Plato extra sujeto a disponibilidad. Consultar disponibilidad.",
+        precio: "S/. --",
         imagen: ""
       },
       {
         nombre: "Lomo Saltado",
-        descripcion: "Trozos de carne salteados con cebolla, tomate y papas fritas.",
-        precio: "S/. 11.00",
+        descripcion: "Plato extra sujeto a disponibilidad.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Tortilla de Verduras",
-        descripcion: "Plato ligero de huevos batidos y verduras frescas.",
-        precio: "S/. 9.00",
+        nombre: "Chuleta Frita",
+        descripcion: "Plato extra sujeto a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Chicharrón de Pollo",
+        descripcion: "Plato extra sujeto a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Trucha Frita Entera y Mitad",
+        descripcion: "Trucha frita disponible entera o en mitad. Sujeto a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Tortilla de Verdura",
+        descripcion: "Tortilla de verdura sujeta a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Pollo Frito",
+        descripcion: "Pollo frito con vaso de refresco.",
+        precio: "S/. --",
         imagen: ""
       },
       {
         nombre: "Saltado de Pollo",
-        descripcion: "Trozos de pollo salteados al estilo criollo con papas fritas.",
-        precio: "S/. 9.00",
+        descripcion: "Plato extra sujeto a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Boquichito Frito",
+        descripcion: "Boquichito frito sujeto a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Tallarín Saltado",
+        descripcion: "Tallarín saltado sujeto a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Pacotana Frita",
+        descripcion: "Pacotana frita sujeta a disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Pollo a la Plancha",
+        descripcion: "Pollo a la plancha sujeto a disponibilidad.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
   },
   {
-    id: "menu-11-00",
-    nombre: "Menú (S/ 11.00)",
+    id: "porciones",
+    nombre: "Porciones",
     items: [
       {
-        nombre: "Chicharrón",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Porciones de Tacacho",
+        descripcion: "Porción adicional de tacacho.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Chuleta",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Porciones de Chifle",
+        descripcion: "Porción adicional de chifle.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Milanesa",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Maduro Frito",
+        descripcion: "Porción de plátano maduro frito.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Filete de Pechuga",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Yuca Frita",
+        descripcion: "Porción de yuca frita.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Chaufa Regional",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Plátano Frito",
+        descripcion: "Porción de plátano frito.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Cecina - Chorizo",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Porción de Arroz",
+        descripcion: "Porción adicional de arroz.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Tilapia Frita",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Porción de Chicharrón",
+        descripcion: "Porción adicional de chicharrón.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Jurel Frito",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Porción de Chicharrón Mixto",
+        descripcion: "Porción adicional de chicharrón mixto.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Tortilla de Verduras",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
+        nombre: "Porción de Chicharrón de Doncella",
+        descripcion: "Porción adicional de chicharrón de doncella.",
+        precio: "S/. --",
         imagen: ""
       },
       {
-        nombre: "Arroz a la Cubana",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Saltadito de Pollo",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Lomo Saltado",
-        descripcion: "Opción de Menú.",
-        precio: "S/. 11.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "jugos-especiales",
-    nombre: "Jugos Especiales",
-    items: [
-      {
-        nombre: "Surtido Huevo",
-        descripcion: "Jugo surtido licuado con huevo.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Surtido Leche",
-        descripcion: "Jugo surtido licuado con leche.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Surtido / Huevo / Leche",
-        descripcion: "Jugo surtido súper nutritivo con huevo y leche.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Naranja / Huevo",
-        descripcion: "Jugo de naranja licuado con huevo.",
-        precio: "S/. 7.00",
-        imagen: ""
-      },
-      {
-        nombre: "Naranja / Huevo / Malta",
-        descripcion: "Combinación energizante de naranja, huevo y malta.",
-        precio: "S/. 9.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Leche",
-        descripcion: "Jugo de papaya batido con leche.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Piña",
-        descripcion: "Jugo refrescante de papaya y piña.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Melón",
-        descripcion: "Jugo natural combinado de papaya y melón.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Piña / Naranja",
-        descripcion: "Trío frutal refrescante a base de papaya, piña y naranja.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Papaya / Naranja",
-        descripcion: "Jugo clásico combinado de papaya y naranja.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Naranja / Piña",
-        descripcion: "Mix cítrico refrescante de naranja y piña.",
-        precio: "S/. 8.00",
-        imagen: ""
-      },
-      {
-        nombre: "Super Power",
-        descripcion: "Jugo especial energizante de la casa.",
-        precio: "S/. 11.00",
-        imagen: ""
-      },
-      {
-        nombre: "Maltina",
-        descripcion: "Bebida energética tradicional a base de malta.",
-        precio: "S/. 11.00",
-        imagen: ""
-      }
-    ]
-  },
-  {
-    id: "ponches",
-    nombre: "Ponches",
-    items: [
-      {
-        nombre: "Solo",
-        descripcion: "Ponche tradicional caliente.",
-        precio: "S/. 4.00",
-        imagen: ""
-      },
-      {
-        nombre: "Con Café",
-        descripcion: "Ponche tradicional batido con esencia de café.",
-        precio: "S/. 5.00",
-        imagen: ""
-      },
-      {
-        nombre: "Con Malta",
-        descripcion: "Ponche tradicional batido con bebida de malta.",
-        precio: "S/. 6.00",
-        imagen: ""
-      },
-      {
-        nombre: "Con Naranja",
-        descripcion: "Ponche con toques cítricos de naranja.",
-        precio: "S/. 6.00",
+        nombre: "Porción de Papas Fritas con Huevo Frito",
+        descripcion: "Porción de papas fritas acompañadas con huevo frito.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
@@ -773,9 +365,297 @@ export const DEFAULT_MENU_DATA: Category[] = [
     nombre: "Refrescos",
     items: [
       {
-        nombre: "Chicha Morada o Cebada",
-        descripcion: "Jarra de refresco tradicional frío.",
-        precio: "S/. 4.00",
+        nombre: "Chicha Morada",
+        descripcion: "Refresco tradicional de maíz morado.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Maracuyá",
+        descripcion: "Refresco natural de maracuyá.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Camu Camu",
+        descripcion: "Refresco natural de camu camu.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Cebada",
+        descripcion: "Refresco de cebada.",
+        precio: "S/. --",
+        imagen: ""
+      }
+    ]
+  },
+  {
+    id: "bebidas",
+    nombre: "Bebidas",
+    items: [
+      {
+        nombre: "Inca y Coca 296 ml",
+        descripcion: "Gaseosa Inca Kola o Coca-Cola en presentación de 296 ml.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Inca y Coca 600 ml",
+        descripcion: "Gaseosa Inca Kola o Coca-Cola en presentación de 600 ml.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Inca y Coca Gordita",
+        descripcion: "Gaseosa Inca Kola o Coca-Cola en presentación gordita.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Inca y Coca 1L",
+        descripcion: "Gaseosa Inca Kola o Coca-Cola en presentación de 1 litro.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Inca y Coca 1 1/2 L",
+        descripcion: "Gaseosa Inca Kola o Coca-Cola en presentación de 1 litro y medio.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Inca y Coca 3L",
+        descripcion: "Gaseosa Inca Kola o Coca-Cola en presentación de 3 litros.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Cindy",
+        descripcion: "Bebida Cindy.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Esporade",
+        descripcion: "Bebida hidratante Esporade.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "San Luis",
+        descripcion: "Agua San Luis.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Power",
+        descripcion: "Bebida Power.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Bio",
+        descripcion: "Bebida Bio.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Agua San Carlos",
+        descripcion: "Agua San Carlos.",
+        precio: "S/. --",
+        imagen: ""
+      }
+    ]
+  },
+  {
+    id: "aperitivo-marino",
+    nombre: "Aperitivo Marino",
+    items: [
+      {
+        nombre: "Leche de Tigre",
+        descripcion: "Aperitivo marino a base de jugo de ceviche, pescado, limón y ají.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Chilcano",
+        descripcion: "Caldo marino tradicional.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Leche de Tigre Mixto",
+        descripcion: "Leche de tigre con mixtura marina.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Leche de Tigre + Chicharrón",
+        descripcion: "Leche de tigre acompañada con chicharrón.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Leche Mixto + Chicharrón",
+        descripcion: "Leche mixta acompañada con chicharrón.",
+        precio: "S/. --",
+        imagen: ""
+      }
+    ]
+  },
+  {
+    id: "platos-frios",
+    nombre: "Platos Fríos",
+    items: [
+      {
+        nombre: "Ceviche a lo Puerto Marino",
+        descripcion: "Ceviche especial preparado al estilo de la casa.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Ceviche de Pescado",
+        descripcion: "Ceviche tradicional preparado con pescado.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Ceviche de Doncella",
+        descripcion: "Ceviche preparado con doncella.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Ceviche Mixto",
+        descripcion: "Ceviche mixto con camarón, mixtura, langostino, cangrejo, pota, pescado y tentáculo.",
+        precio: "S/. --",
+        imagen: ""
+      }
+    ]
+  },
+  {
+    id: "platos-hot",
+    nombre: "Platos Hot",
+    items: [
+      {
+        nombre: "Arroz con Mariscos",
+        descripcion: "Arroz caliente preparado con mariscos.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Chaufa de Mariscos",
+        descripcion: "Chaufa preparado con mariscos.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Chaufa de Pescado",
+        descripcion: "Chaufa preparado con pescado.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Chaufa Mixto",
+        descripcion: "Chaufa mixto con pescado y mariscos.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Parihuela Mixto",
+        descripcion: "Parihuela mixta con pescado, pota, cangrejo, mistura y pulpo.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Sudado de Pescado",
+        descripcion: "Sudado caliente preparado con pescado.",
+        precio: "S/. --",
+        imagen: ""
+      }
+    ]
+  },
+  {
+    id: "cervezas",
+    nombre: "Cervezas",
+    items: [
+      {
+        nombre: "Corona",
+        descripcion: "Cerveza Corona. Preguntar disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Dorcher",
+        descripcion: "Cerveza Dorcher. Preguntar disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Cristal",
+        descripcion: "Cerveza Cristal. Preguntar disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "San Juan",
+        descripcion: "Cerveza San Juan. Preguntar disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Cusqueña",
+        descripcion: "Cerveza Cusqueña. Preguntar disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Mike's",
+        descripcion: "Bebida Mike's. Preguntar disponibilidad.",
+        precio: "S/. --",
+        imagen: ""
+      }
+    ]
+  },
+  {
+    id: "frozen",
+    nombre: "Frozen",
+    items: [
+      {
+        nombre: "Limonada Frozen",
+        descripcion: "Bebida frozen de limonada.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Frozen de Fresa",
+        descripcion: "Bebida frozen de fresa.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Frozen de Mango",
+        descripcion: "Bebida frozen de mango.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Frozen de Piña",
+        descripcion: "Bebida frozen de piña.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Frozen de Quito Quito",
+        descripcion: "Bebida frozen de quito quito.",
+        precio: "S/. --",
+        imagen: ""
+      },
+      {
+        nombre: "Frozen de Granada",
+        descripcion: "Bebida frozen de granada.",
+        precio: "S/. --",
         imagen: ""
       }
     ]
